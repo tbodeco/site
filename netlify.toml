@@ -1,0 +1,11 @@
+# Configuration Netlify : à chaque changement sur GitHub,
+# Netlify lance build.py puis met en ligne le dossier public/.
+[build]
+  command = "python3 build.py"
+  publish = "public"
+
+# Les photos changent rarement : le navigateur peut les garder un jour.
+[[headers]]
+  for = "/photos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

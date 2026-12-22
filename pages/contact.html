@@ -1,0 +1,48 @@
+<section class="page-head">
+  <div class="wrap">
+    <div class="chips" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <h1>Parlons de votre intérieur</h1>
+    <p class="lead">Décrivez votre projet en quelques lignes. Tatiana vous recontacte pour convenir d’une visite et établir un devis.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap contact">
+    <div class="coords reveal">
+      <div><small>Téléphone</small><a href="tel:+33631067338">06 31 06 73 38</a></div>
+      <div><small>E-mail</small><a href="mailto:tbodeco@gmail.com">tbodeco@gmail.com</a></div>
+      <div><small>Zone d’intervention</small><strong>Sud Seine-et-Marne (77), Île-de-France et partout en France</strong></div>
+      <div><small>Instagram</small><a href="https://www.instagram.com/tbodeco/">@tbodeco</a></div>
+    </div>
+
+    <form id="devis" class="reveal" novalidate>
+      <label>Nom et prénom
+        <input id="nom" name="nom" type="text" autocomplete="name" required>
+      </label>
+      <label>Téléphone
+        <input id="tel" name="tel" type="tel" autocomplete="tel">
+      </label>
+      <label>E-mail
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </label>
+      <label>Ville du projet
+        <input id="ville" name="ville" type="text" autocomplete="address-level2">
+      </label>
+      <label class="full">Type de projet
+        <select id="projet" name="projet" required>
+          <option value="Peinture et rénovation">Peinture et rénovation</option>
+          <option value="Aménagement et décoration">Aménagement et décoration</option>
+          <option value="Home staging">Home staging</option>
+          <option value="Projet clé en main">Projet clé en main</option>
+          <option value="Autre">Autre</option>
+        </select>
+      </label>
+      <label class="full">Votre projet
+        <textarea id="message" name="message" required placeholder="Pièces concernées, surface approximative, vos envies, délais souhaités…"></textarea>
+      </label>
+      <div class="full"><button class="btn" type="submit">Préparer ma demande</button></div>
+      <p id="form-note" class="note" role="status" hidden></p>
+      <p class="small full">Le bouton ouvre votre messagerie avec la demande déjà rédigée. Vos informations ne sont pas enregistrées sur ce site.</p>
+    </form>
+  </div>
+</section>
