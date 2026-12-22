@@ -65,10 +65,11 @@
       ['bibliotheque', 'Bibliothèque', 'Mise en peinture de mobilier'],
       ['terracotta', 'Mur d’accent', 'Peinture'],
       ['chambre', 'Chambre', 'Papier peint · Peinture'],
-      ['cuisine', 'Cuisine', 'Papier peint'],
+      ['cuisine', 'Cuisine', 'Papier peint · Peinture de mobilier'],
       ['escalier', 'Escalier', 'Rénovation d’escalier'],
       ['plafond', 'Plafond bois', 'Rénovation de plafond'],
-      ['lambris', 'Plafond lambrissé', 'Peinture de plafond'],
+      ['lambris', 'Plafond en lambris', 'Peinture de plafond'],
+      ['salle-a-manger', 'Salle à manger', 'Peinture · Rénovation'],
     ];
     rail.innerHTML = PROJETS.map(([k, t, c]) => `
       <article>
