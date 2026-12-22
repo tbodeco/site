@@ -1,0 +1,48 @@
+<section class="page-head">
+  <div class="wrap">
+    <div class="chips" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <h1>Let’s talk about your home</h1>
+    <p class="lead">Describe your project in a few lines. Tatiana will get back to you to arrange a visit and prepare a quote.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap contact">
+    <div class="coords reveal">
+      <div><small>Phone</small><a href="tel:+33631067338">+33 6 31 06 73 38</a></div>
+      <div><small>Email</small><a href="mailto:tbodeco@gmail.com">tbodeco@gmail.com</a></div>
+      <div><small>Where she works</small><strong>Based south of Paris (Seine-et-Marne, France), working across France and in Australia</strong></div>
+      <div><small>Instagram</small><a href="https://www.instagram.com/tbodeco/">@tbodeco</a></div>
+    </div>
+
+    <form id="devis" class="reveal" novalidate>
+      <label>Full name
+        <input id="nom" name="nom" type="text" autocomplete="name" required>
+      </label>
+      <label>Phone
+        <input id="tel" name="tel" type="tel" autocomplete="tel">
+      </label>
+      <label>Email
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </label>
+      <label>Project location
+        <input id="ville" name="ville" type="text" autocomplete="address-level2">
+      </label>
+      <label class="full">Type of project
+        <select id="projet" name="projet" required>
+          <option value="Painting and renovation">Painting and renovation</option>
+          <option value="Interior design and styling">Interior design and styling</option>
+          <option value="Home staging">Home staging</option>
+          <option value="Turnkey project">Turnkey project</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <label class="full">Your project
+        <textarea id="message" name="message" required placeholder="Rooms involved, approximate size, what you have in mind, preferred timing…"></textarea>
+      </label>
+      <div class="full"><button class="btn" type="submit">Prepare my request</button></div>
+      <p id="form-note" class="note" role="status" hidden></p>
+      <p class="small full">The button opens your email app with the request already written. Your details are not stored on this site.</p>
+    </form>
+  </div>
+</section>

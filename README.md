@@ -7,7 +7,8 @@ Site vitrine de TBO Déco, Tatiana Barlatier : peinture, rénovation et décorat
 
 | Dossier ou fichier | Ce qu'il contient |
 | --- | --- |
-| `pages/` | Le contenu de chaque page (textes, photos utilisées). **C'est ici qu'on modifie les textes.** |
+| `pages/` | Le contenu de chaque page en français (textes, photos utilisées). **C'est ici qu'on modifie les textes.** |
+| `pages/en/` | Les mêmes pages en anglais, avec les mêmes noms de fichiers. |
 | `static/photos/` | Les photos du site (format JPEG, 1200 × 1600 px environ). |
 | `static/css/style.css` | Les couleurs, les polices et la mise en page. |
 | `static/js/main.js` | Le menu mobile, les filtres de la galerie, les curseurs avant / après, le formulaire de contact. |
@@ -37,14 +38,16 @@ Claude fait la modification et l'enregistre sur GitHub, puis Netlify met le site
 ### Directement sur GitHub
 
 - **Changer un texte** : ouvrir le fichier de la page dans `pages/`, cliquer sur le crayon, modifier le texte entre les balises (sans toucher à ce qui est entre `<` et `>`), puis « Commit changes ».
+- **Version anglaise** : chaque changement de texte, de photo ou de galerie se fait deux fois, dans `pages/` et dans `pages/en/`. Le picto langue de l'en-tête (globe + EN/FR) mène à la même page dans l'autre langue.
 - **Ajouter une photo** : dans `static/photos/`, « Add file » puis « Upload files ». Nommer la photo en minuscules, sans espace ni accent (ex. `salon-vert.jpg`), puis l'ajouter dans la page voulue.
 - **Remplacer une photo** : de préférence, lui donner un **nouveau nom**. Sinon, certains visiteurs peuvent encore voir l'ancienne pendant un jour.
 
 ## Où se trouve quoi
 
-- **Galerie Réalisations** : `pages/realisations.html`. Chaque photo est une ligne `<button … data-cat="…">`. La catégorie (`deco`, `peinture` ou `renovation`) range la photo sous le bon onglet. La légende entre `<span>` et `</span>` ne cite que les savoir-faire, sans couleurs.
+- **Galerie Réalisations** : `pages/realisations.html`. Chaque photo est une ligne `<button … data-cat="…">`. La catégorie (`deco`, `peinture` ou `renovation`) range la photo sous le bon onglet. La légende entre `<span>` et `</span>` ne cite que les savoir-faire, sans couleurs. Ajouter la même ligne, traduite, dans `pages/en/realisations.html`.
+- **Curseurs avant / après** : dans `static/js/main.js`, liste `PROJETS` : nom des photos, titre et savoir-faire en français, puis en anglais.
 - **Curseurs avant / après** (onglet Avant / après de Réalisations) : liste `PROJETS` au début de la partie « Avant / après » de `static/js/main.js`. Chaque projet utilise deux photos nommées `nom-avant.jpg` et `nom-apres.jpg`, au format vertical.
-- **Téléphone, e-mail, zone, Instagram** : dans `build.py`, partie `FOOTER`, ainsi que dans `pages/contact.html`.
+- **Téléphone, e-mail, zone, Instagram** : dans `build.py`, partie `T` (textes communs en français et en anglais), ainsi que dans `pages/contact.html` et `pages/en/contact.html`.
 
 ## Voir le site sur un ordinateur (facultatif)
 

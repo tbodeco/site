@@ -394,3 +394,24 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--sage); outl
 .ba-panel .rail-head { align-items: center; }
 .tri-title { margin: clamp(48px, 6vw, 72px) 0 24px; }
 .ba-panel { margin-bottom: 28px; }
+
+/* Encarts qualité (Services) */
+.quality { margin-top: 28px; padding: 20px 22px; background: var(--bg-2); border-left: 3px solid var(--sage); }
+.quality h3 { font: 600 13px/1.3 var(--sans); text-transform: uppercase; letter-spacing: .18em; color: var(--deep); margin: 0 0 10px; }
+.quality p { margin: 0; font-size: 15px; line-height: 1.6; }
+
+/* Sélecteur de langue (en-tête) */
+.lang {
+  display: inline-flex; align-items: center; gap: 6px;
+  text-decoration: none; color: var(--ink);
+  font: 600 12px/1 var(--sans); letter-spacing: .14em;
+  padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px;
+  transition: border-color .2s, color .2s;
+}
+.lang:hover { border-color: var(--sage); color: var(--deep); }
+.lang svg { flex: none; }
+@media (max-width: 860px) {
+  .top .wrap { gap: 10px; }
+  .lang { margin-inline-start: auto; }
+  .burger { margin-inline-start: 0; }
+}
