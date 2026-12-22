@@ -415,3 +415,9 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--sage); outl
   .lang { margin-inline-start: auto; }
   .burger { margin-inline-start: 0; }
 }
+
+/* Mentions légales */
+.legal-text > * { max-width: 760px; }
+.legal-text h2 { font-size: clamp(24px, 3vw, 30px); margin: 40px 0 12px; }
+.legal-text h2:first-child { margin-top: 0; }
+.legal-text p { margin: 0 0 14px; line-height: 1.7; }

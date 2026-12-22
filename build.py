@@ -22,7 +22,10 @@ OUT = ROOT / "public"
 # à recharger les styles et le script après chaque mise à jour.
 VER = time.strftime("%Y%m%d%H%M")
 
-PAGES = ["index", "services", "realisations", "a-propos", "contact"]
+PAGES = ["index", "services", "realisations", "a-propos", "contact", "mentions-legales"]
+
+# Adresse du site en ligne (image de partage, liens entre langues)
+SITE = "https://tbodeco.com"
 
 # Textes communs, par langue
 T = {
@@ -33,7 +36,9 @@ T = {
             "realisations": "Réalisations — TBO Déco",
             "a-propos": "À propos — TBO Déco",
             "contact": "Contact et devis — TBO Déco",
+            "mentions-legales": "Mentions légales — TBO Déco",
         },
+        "legal": "Mentions légales",
         "nav": [("index", "Accueil"), ("services", "Services"), ("realisations", "Réalisations"), ("a-propos", "À propos")],
         "contact_label": "Contact",
         "cta": "Demander un devis",
@@ -59,7 +64,9 @@ T = {
             "realisations": "Our work — TBO Déco",
             "a-propos": "About — TBO Déco",
             "contact": "Contact and quotes — TBO Déco",
+            "mentions-legales": "Legal notice — TBO Déco",
         },
+        "legal": "Legal notice",
         "nav": [("index", "Home"), ("services", "Services"), ("realisations", "Our work"), ("a-propos", "About")],
         "contact_label": "Contact",
         "cta": "Get a quote",
@@ -99,8 +106,9 @@ def other_url(lang, slug):
 
 def head(lang, slug):
     t = T[lang]; r = root(lang); title = t["titles"][slug]
-    fr_url = f"{'../' if lang == 'en' else ''}{slug}.html"
-    en_url = f"{'' if lang == 'en' else 'en/'}{slug}.html"
+    page = "" if slug == "index" else f"{slug}.html"
+    fr_url = f"{SITE}/{page}"
+    en_url = f"{SITE}/en/{page}"
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -111,7 +119,8 @@ def head(lang, slug):
 <meta name="description" content="{t['desc']}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{t['desc']}">
-<meta property="og:image" content="{r}photos/vitrine-salle-de-bain.jpg">
+<meta property="og:url" content="{fr_url if lang == 'fr' else en_url}">
+<meta property="og:image" content="{SITE}/photos/vitrine-salle-de-bain.jpg">
 <link rel="alternate" hreflang="fr" href="{fr_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -176,7 +185,7 @@ def footer(lang):
     </div>
     <div class="legal">
       <span>© <span id="year">2026</span> TBO Déco · Tatiana Barlatier</span>
-      <span>{t['photos']}</span>
+      <span>{t['photos']} · <a href="mentions-legales.html">{t['legal']}</a></span>
     </div>
   </div>
 </footer>
